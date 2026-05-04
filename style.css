@@ -1,0 +1,29 @@
+button {
+    padding: 10px;
+    background-color: #5382b5;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+ 
+button:hover {
+    background-color:#5382b5;
+    color: #26cbfd;
+}
+ 
+img {
+    width: 200px;
+    margin: 10px;
+    border-radius: 8px;
+}
+ 
+.img2 {
+    width: 300px;
+}
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #9130ae;
+    color: rgb(246, 199, 255);
+}
